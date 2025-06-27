@@ -10,7 +10,7 @@ Changes the player's role to a random role from a provided list.
   actions:
     - type: ChangeRole
       parameters:
-        roles: [Scp173, Scientist, NtfCommander]
+        roles: [Scp173, Scientist, NtfCaptain]
 ```
 
 - `roles`: List of possible role names (required).

@@ -18,6 +18,10 @@
 
 See the sidebar for detailed documentation on each action and its configuration.
 
+## Item and Role names
+
+In the sidebar you will find a list for Item and Role names which you can use to setup the SpawnItem action and the ChangeRole action.
+
 ---
 
 📚 Use the sidebar to explore each action type, see configuration examples, and learn best practices.
